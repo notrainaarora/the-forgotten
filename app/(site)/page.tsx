@@ -130,7 +130,7 @@ export default async function Home() {
             <div className="phase">
               <div className="num">03</div>
               <div><span className="kicker">Give back</span><h3>The Coffee Table Book</h3></div>
-              <p>The strongest stories become a curated book of narratives and photography that celebrates identity, service, and humanity. All proceeds go to established nonprofits.</p>
+              <p>Once the archive reaches 100 stories, it becomes a curated book of narratives and photography that celebrates identity, service, and humanity, with every published author credited by name. All proceeds go to established nonprofits.</p>
             </div>
           </div>
         </div>
@@ -147,11 +147,11 @@ export default async function Home() {
             </div>
             <div className="motion-cell">
               <div className="stat-num">50</div>
-              <div className="stat-label">care packages led and distributed to people experiencing homelessness</div>
+              <div className="stat-label">care packages assembled and distributed to people experiencing homelessness</div>
             </div>
             <div className="motion-cell">
               <div className="stat-num">01</div>
-              <div className="stat-label">school-wide presentation raising awareness of the issue</div>
+              <div className="stat-label">school-wide presentation to raise awareness of homelessness</div>
             </div>
           </div>
         </div>
