@@ -8,9 +8,9 @@ export const SITE = {
 };
 
 export const SUBJECT_TYPES = [
-  { value: "veteran", label: "Veteran" },
-  { value: "senior", label: "Senior" },
-  { value: "other", label: "Someone else overlooked" },
+  { value: "veteran", label: "Veteran", plural: "Veterans" },
+  { value: "senior", label: "Senior", plural: "Seniors" },
+  { value: "other", label: "Someone else overlooked", plural: "Others" },
 ] as const;
 
 export const FORMATS = [
