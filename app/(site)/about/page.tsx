@@ -26,10 +26,10 @@ export default function About() {
           <h2>How it works</h2>
           <ol>
             <li><strong>Teens connect</strong> with a veteran, senior, or someone else overlooked in their own community, ideally through a shelter, senior center, VA program, or other partner organization.</li>
-            <li><strong>They get written consent</strong>, then listen and document the person&rsquo;s story through writing, interviews, and photography.</li>
+            <li><strong>They get written consent</strong>, then listen to and document the person&rsquo;s story through writing, interviews, and photography.</li>
             <li><strong>Every submission is reviewed</strong> before it&rsquo;s published, for accuracy, dignity, and safety.</li>
             <li><strong>Stories go into the archive</strong>, organized by theme, region, and issue, and the strongest are shared on social media.</li>
-            <li><strong>The best become a book.</strong> A curated coffee table book of narratives and photography, with all proceeds going to established nonprofits.</li>
+            <li><strong>The archive becomes a book.</strong> Once we reach 100 stories, we&rsquo;ll publish a curated coffee table book of narratives and photography, with every published author credited by name and all proceeds going to established nonprofits.</li>
           </ol>
 
           <h2>Our principles</h2>
@@ -44,7 +44,7 @@ export default function About() {
           <p>
             The Forgotten was founded by {SITE.founder}, a high school sophomore who had already led a drive that
             assembled and distributed 50 care packages to people experiencing homelessness, and gave a school-wide
-            presentation to raise awareness of the issue.
+            presentation to raise awareness of homelessness.
           </p>
           <p>
             Want to partner with us, bring The Forgotten to your school, or connect us with an organization?{" "}
