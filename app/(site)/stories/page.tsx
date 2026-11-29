@@ -53,7 +53,7 @@ export default async function StoriesPage({ searchParams }: { searchParams: SP }
           <div className="chips" style={{ marginBottom: 16 }}>
             <Link href={href({ subject: undefined, page: undefined })} className={`chip${!filters.subject ? " on" : ""}`} style={{ textDecoration: "none" }}>Everyone</Link>
             {SUBJECT_TYPES.map((t) => (
-              <Link key={t.value} href={href({ subject: t.value, page: undefined })} className={`chip${filters.subject === t.value ? " on" : ""}`} style={{ textDecoration: "none" }}>{t.label}s</Link>
+              <Link key={t.value} href={href({ subject: t.value, page: undefined })} className={`chip${filters.subject === t.value ? " on" : ""}`} style={{ textDecoration: "none" }}>{t.plural}</Link>
             ))}
           </div>
 
