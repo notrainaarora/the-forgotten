@@ -37,7 +37,7 @@ export default function SiteFooter() {
         </div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} The Forgotten · Every story shared with written permission</span>
-          <span><Link href="/privacy">Privacy</Link> · theforgotten.site</span>
+          <span><Link href="/privacy">Privacy</Link> · {SITE.url.replace(/^https?:\/\//, "")}</span>
         </div>
       </div>
     </footer>
