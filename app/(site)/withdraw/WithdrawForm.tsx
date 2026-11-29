@@ -13,7 +13,7 @@ export default function WithdrawForm() {
   if (state === "done")
     return (
       <div className="notice notice-ok">
-        <strong>We&rsquo;ve received your request.</strong> WeWe&rsquo;ll take the story down while we review it and confirm by email at {f.requester_email}.rsquo;ll act on it promptly and confirm by email at {f.requester_email}.
+        <strong>We&rsquo;ve received your request.</strong> We&rsquo;ll take the story down while we review it and confirm by email at {f.requester_email}.
         {demo && <div style={{ marginTop: 6 }}>(Preview mode: nothing was saved.)</div>}
       </div>
     );
